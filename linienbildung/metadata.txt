@@ -1,0 +1,19 @@
+[general]
+name=Linienbildung aus Aufmaß
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=Builds lines and polygons from survey points by code and point number, exports GeoPackage and DXF | Bildet Linien und Flächen aus Vermessungspunkten nach Code und Punktnummer, Export GeoPackage und DXF
+version=1.0.0
+author=Konstantinos Chantzis
+email=costashantzis@gmail.com
+about=Survey Line Builder turns surveyed points into lines and polygons. Points are grouped by code and line number (e.g. BK1, BK2, GB1) and connected in point number order. Control codes S (start), E (end) and C (close) split or close lines. An editable code table defines line, polygon and point codes. The plugin reports unknown or unreadable codes, lines with one point, polygons with fewer than three points, self-intersecting polygons, duplicate points and gaps above a set distance. Results are created as styled layers with length and area, and can be exported to GeoPackage and DXF (3D polylines, one layer per code). | Linienbildung aus Aufmaß bildet aus Vermessungspunkten Linien und Flächen. Die Punkte werden nach Code und Liniennummer gruppiert (z. B. BK1, BK2, GB1) und in der Reihenfolge der Punktnummern verbunden. Steuercodes S (Start), E (Ende) und C (schließen) trennen oder schließen Linien. Eine bearbeitbare Codetabelle legt Linien-, Flächen- und Punktcodes fest. Das Plugin meldet unbekannte oder nicht lesbare Codes, Linien mit einem Punkt, Flächen mit weniger als drei Punkten, sich selbst schneidende Flächen, doppelte Punkte und Lücken über einem eingestellten Abstand. Ergebnisse entstehen als dargestellte Layer mit Länge und Fläche und lassen sich als GeoPackage und DXF exportieren (3D-Polylinien, ein Layer je Code).
+tracker=https://github.com/KonstantinosChantzis/QGIS-Survey-Line-Builder/issues
+repository=https://github.com/KonstantinosChantzis/QGIS-Survey-Line-Builder
+homepage=https://github.com/KonstantinosChantzis/QGIS-Survey-Line-Builder
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+tags=survey,surveying,point code,lines,polygons,dxf,geopackage,cad,vermessung,aufmass,linienbildung
+changelog=1.0.0 First version: lines and polygons from survey codes, control codes S/E/C, code table, checks, GeoPackage and DXF export | Erste Version: Linien und Flächen aus Vermessungscodes, Steuercodes S/E/C, Codetabelle, Prüfungen, Export GeoPackage und DXF
